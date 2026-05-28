@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setup-tools", "setuptools-scm"]
+build-backend = ["setuptools.build_meta"]
+
+[project]
+name = "vatsimpy"
+authors = [
+    {name = "Sam Towers", email = "justarandomape@gmail.com"},
+]
+description = "Pythonic VATSIM API wrapper"
+readme = "README.md"
+requires-python = ">=3.8"
+keywords = ["vatsim"]
+license = "GPL-3.0"
+classifiers = [
+    "Programming Language :: Python :: 3"
+]
+dependencies = [
+    "requests",
+    'importlib-metadata; python_version<"3.10"',
+]
+dynamic = ["version"]
